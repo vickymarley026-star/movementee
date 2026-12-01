@@ -1,0 +1,16 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/services/:slug",
+      "destination": "/services-:slug",
+      "permanent": false
+    },
+    {
+      "source": "/resources",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
